@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>増殖する「既読」スルー回避</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone-container">
+    <!-- ヘッダー（スコア・ライフ表示） -->
+    <header class="status-bar">
+      <div class="score-box">返信数: <span id="score">0</span></div>
+      <div class="life-box" id="life">❤️❤️❤️</div>
+    </header>
+
+    <!-- メインのプレイエリア（ここに通知が増殖する） -->
+    <main id="game-area" class="game-area">
+      <!-- スタート画面 -->
+      <div id="start-screen" class="overlay">
+        <h1>増殖する「既読」<br>スルー回避</h1>
+        <p class="rule">
+          次々届く通知から<br>
+          <strong class="highlight">「了解！」だけタップ</strong>して返信せよ！<br>
+          <small>※それ以外はスルー／放置しすぎると既読無視でアウト</small>
+        </p>
+        <button id="start-btn" class="btn">ゲームスタート</button>
+      </div>
+
+      <!-- ゲームオーバー画面 -->
+      <div id="gameover-screen" class="overlay hidden">
+        <h2>社会的な死（既読無視）</h2>
+        <p class="result-text">あなたの返信数: <strong id="final-score">0</strong> 件</p>
+        <p id="rank-text" class="rank-text"></p>
+        <button id="share-btn" class="btn share-btn">𝕏 で結果をポストする</button>
+        <button id="retry-btn" class="btn retry-btn">もう一度遊ぶ</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
